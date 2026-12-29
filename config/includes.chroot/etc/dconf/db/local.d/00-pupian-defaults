@@ -1,0 +1,6 @@
+[org/cinnamon/desktop/background]
+picture-uri='file:///usr/share/backgrounds/pupian/default.jpg'
+picture-options='zoom'
+
+[org/cinnamon]
+favorite-apps=['firefox-esr.desktop', 'nemo.desktop', 'org.gnome.Terminal.desktop']
